@@ -26,7 +26,6 @@ optbands1D/    optical bands, 1D nanobeam unit cell
 nanobeam/      full nanobeam cavity: mechanics, optics, couplings, optimization
 ```
 
-![Cross unit cell: solid versus hollow definition](mechbands2D/CrossBandsHollowSolidDefinition.jpg)
 
 *Definition of the "solid" and "hollow" cross unit cells used in `mechbands2D`.*
 
